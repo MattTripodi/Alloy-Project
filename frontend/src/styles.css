@@ -1,0 +1,11 @@
+/* frontend/src/styles.css */
+.container { max-width: 700px; margin: 40px auto; font-family: system-ui, Arial, sans-serif; }
+form div { margin-bottom: 10px; }
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+input { width: 100%; padding: 8px; box-sizing: border-box; }
+button { padding: 10px 18px; border-radius: 6px; cursor: pointer; }
+.outcome { margin-top: 20px; padding: 16px; border-radius: 8px; }
+.approved { background: #e6ffed; border: 1px solid #32a852; }
+.review { background: #fff4e6; border: 1px solid #ff9933; }
+.denied { background: #ffe6e6; border: 1px solid #d11a2a; }
+.error { margin-top: 10px; color: #b00020; font-weight: 600; }
